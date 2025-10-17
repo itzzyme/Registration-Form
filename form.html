@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<!-- 
+This HTML form secion uses the POST method to send data to the PHP script "result.php".
+And each input field corresponds to a required user detail.
+-->
+<form method="POST" action="result.php">
+
+    <!-- Je Mary -->
+    <label for="firstname">First Name:</label><br> 
+    <input type="text" name="firstname" id="firstname" required><br><br>
+    
+    <!-- 20 Year Old -->
+    <label for="age">Age:</label><br>
+    <input type="number" name="age" id="age" required><br><br>
+    
+    <!-- Female -->
+    <label for="gender">Gender:</label><br>
+    <select name="gender" id="gender" required>
+        <option value="">--Select--</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select><br><br>
+
+    <!-- “Life isn’t about finding the light at the end of the tunnel; 
+     it’s about learning to carry your own flame through the darkness” -->
+    <label for="quote">Quote in Life:</label><br>
+    <textarea name="quote" id="quote" rows="4" cols="50" required></textarea><br><br>
+
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
